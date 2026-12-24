@@ -19,7 +19,7 @@
   <img src="https://img.shields.io/badge/tests-87%20green-39d353" alt="87 tests">
   <img src="https://img.shields.io/badge/dependencies-0%20in%20the%20tool-388bfd" alt="0 dependencies">
   <img src="https://img.shields.io/badge/demos-20%20models-ffb86b" alt="20 demos">
-  <img src="https://img.shields.io/badge/license-MIT-8b949e" alt="MIT">
+  <img src="https://img.shields.io/badge/license-MITPA--1.1-red.svg" alt="License: MITPA-1.1">
 </p>
 
 <p align="center">
@@ -476,4 +476,4 @@ cargo run -- demo       # end-to-end: model → code → build → headless
 cargo run -- live examples/todo.lisp   # live model
 ```
 
-License: MIT.
+License: MITPA-1.1.
