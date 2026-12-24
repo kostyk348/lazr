@@ -19,7 +19,7 @@
   <img src="https://img.shields.io/badge/тесты-87%20зелёных-39d353" alt="87 тестов">
   <img src="https://img.shields.io/badge/зависимости-0%20в%20инструменте-388bfd" alt="0 зависимостей">
   <img src="https://img.shields.io/badge/демки-21%20модель-ffb86b" alt="21 демка">
-  <img src="https://img.shields.io/badge/license-MITPA--1.1-red.svg" alt="License: MITPA-1.1">
+  <img src="https://img.shields.io/badge/license-MITPA--1.2-red.svg" alt="License: MITPA-1.2">
 </p>
 
 <p align="center">
@@ -480,4 +480,4 @@ cargo run -- demo       # сквозной прогон: модель → код
 cargo run -- live examples/todo.lisp   # живая модель
 ```
 
-Лицензия: MITPA-1.1.
+Лицензия: MITPA-1.2.
